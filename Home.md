@@ -1,1 +1,1 @@
-Welcome to the THSM_SA wiki!
+Welcome to the SMTI_SA wiki!
