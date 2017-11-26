@@ -1,6 +1,4 @@
-# Problem Statements
-
-# PB1- Priority based entity relationship model
+# SMTI_PB1- Priority based entity relationship model
 
 Any Bussiness has several IT components that can be compromised directly or indirectly.
 Any cyber threats on company's infratructure or its product is considered as direct attack and
