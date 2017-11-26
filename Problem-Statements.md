@@ -7,30 +7,28 @@ Any cyber threats on company's infratructure or its product is considered as dir
 any third party tools/service, software and hardware threats or vulnerability is considered as Indirect attack.
 Also, Indirect attack can occur by cyber threats associated with vendor, contractors.
 
+# Direct attack:
 Direct attack on infrastructure causes huge impact due to data breach, Trade secret, finacial loss, etc.
 Direct attack on products affects the revenue, market, etc.
 
 Usually, Bussiness IT Infrastructure is monitored by the company and any breach in the infrastructure should be
 identified by the company itself.
 
-The vulnerabilty or compromise of any proucts either identified by the internal security testing team or
+Attack on company's product such as exploiting the vulnerability of software and hardware components is direct attack on product.
+
+The vulnerability of company's products identified by either internal security testing team or
 open source security researchers independent of the company. Though, most of the researchers are expected to 
 report it to the parent organization many times the bugs are notified through social media like twitter.
 
-Indiect attack on company by exploiting the vulnerabilities of the tools, service, software, products from
-third parties can not be directly controlled by the bussiness and should be prepared to identify the vulnerability 
-and take nessary action to remediate or protect the infratructure from cyber attack but most of these information will 
-not be directly available to the company. Security buletin, social media or news media will best source of the information. 
-for example badrabbit ransomeware was first notified via twitter. 
+# Indirect Attack
+Indirect attack on company by exploiting the vulnerabilities of the tools, service, software, products from
+third parties can not be directly controlled by the business.
 
-Many companies have struggled a cyber security breach by exploiting the vulnerabilities in the third party tools. 
-for example equifax fail to update the apache struts vulnerability and this was exploited in data breach
-So, Social media is best source of threat intelligence for indirect threats to the infrastructure.
+Usually, The vulnerabilities and the patch information from the third party tools can be found in Social media such as @AdobeSec twitter account tweets patch and vulnerability information. Any company can leverage these readily available open source information to reduce the risk of third party software or hardware vulnerabilities
 
 
 # Social Media Threat Intel priority model:
 
-Priority 0: Wide spread malware campaign like ransomeware, spyware, virus that creates trend or movement in Social media
 priority 1: since third party tools like software, hardware product's security vulnerabilty and threats are beyond the control on the individual company and does not get direct update on thesese vulnerability relaying and these information are published in SM
 it takes the first priority
 priority 2: Direct attack on Proucts, since there company products are used widely by consumers and some of these independent researchers are like to annouce the vulnerabilty in SM. it takes second priority
@@ -55,5 +53,4 @@ priority 2 due to third party/ vendor {["Yammer","Xamarin","Mindtree"], ["DDOS",
 Priority 3 {[Microsoft, Windows, Azure] ,["DDOS","hack", "Data Breach","attack"]}
        
 Based on these priority and test entity and relation model one can elevate the machine learning algorithm to find the threat in social media.
-
 
